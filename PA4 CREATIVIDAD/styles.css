@@ -1,0 +1,144 @@
+:root{
+  --mustard:#b06a00;
+  --burgundy:#8a2d2d;
+  --olive:#556b2f;
+  --bg:#fff8f0;
+  --text:#2b2b2b;
+}
+
+*{box-sizing:border-box;font-family:Inter, system-ui}
+
+body{margin:0;background:var(--bg);color:var(--text)}
+.container{max-width:1000px;margin:auto;padding:20px}
+
+.hero{
+  background:linear-gradient(90deg, rgba(176,106,0,.15), rgba(138,45,45,.12));
+  padding:30px 0;
+}
+
+.brand h1{margin:0;color:var(--burgundy)}
+.subtitle{margin:6px 0}
+
+.hero-actions{margin-top:12px}
+
+.section-tag{
+  display:inline-block;
+  padding:4px 10px;
+  border-radius:20px;
+  font-size:12px;
+  background:rgba(176,106,0,.15);
+  color:var(--burgundy);
+}
+
+.btn{
+  padding:14px 18px;
+  border-radius:12px;
+  font-weight:700;
+  border:none;
+  cursor:pointer;
+}
+
+.btn.primary{background:var(--mustard);color:#fff}
+.btn.secondary{background:#fff;border:2px solid var(--olive);color:var(--olive)}
+.btn.full{width:100%;margin-top:8px}
+
+.hero-cards, .mvp-grid{
+  display:flex;
+  gap:16px;
+  flex-wrap:wrap;
+}
+
+.card, .tacho-card, .points-panel{
+  background:#fff;
+  padding:16px;
+  border-radius:14px;
+  box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+
+.info-list{
+  list-style:none;
+  padding:0;
+}
+
+.info-list li{margin:6px 0}
+
+.real-map{
+  width:100%;
+  border-radius:12px;
+  border:3px solid var(--mustard);
+}
+
+.pin{
+  background:var(--olive);
+  color:#fff;
+  border:none;
+  padding:8px;
+  border-radius:10px;
+  margin:4px 0;
+}
+
+.points{
+  font-size:26px;
+  font-weight:800;
+  color:var(--olive);
+  text-align:center;
+}
+
+.footer{
+  margin-top:40px;
+  background:var(--burgundy);
+  color:#fff;
+  text-align:center;
+  padding:20px;
+}
+
+.toast{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:var(--olive);
+  color:#fff;
+  padding:12px;
+  border-radius:10px;
+}
+.imagenes-extra{
+  text-align:center;
+  margin:30px auto;
+}
+
+.imagenes-extra img{
+  width:260px;
+  margin:12px;
+  border-radius:14px;
+  border:3px solid rgba(176,106,0,0.35);
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+.card-guinda{
+  background:#8a2d2d;
+  color:#fff;
+}
+
+.card-mustaza{
+  background:#b06a00;
+  color:#fff;
+}
+
+.card-olivo{
+  background:#556b2f;
+  color:#fff;
+}
+
+/* para que el texto se vea bien */
+.card-guinda p,
+.card-mustaza p,
+.card-olivo p{
+  color:#fff;
+  opacity:0.95;
+}
+
+/* sombra suave para que no se vea pesado */
+.card-guinda,
+.card-mustaza,
+.card-olivo{
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}

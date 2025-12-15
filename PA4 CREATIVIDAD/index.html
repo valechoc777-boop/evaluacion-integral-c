@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EcoPuntos Perú — Reciclar y ganar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="container header-grid">
+    <div class="brand">
+      <h1>EcoPuntos Perú</h1>
+      <p class="subtitle">Recicla, registra y gana recompensas</p>
+      <div class="hero-actions">
+        <button class="btn primary">Empieza a reciclar</button>
+        <button class="btn secondary">Regístrate</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- QUÉ ES -->
+  <section class="intro">
+    <h2>¿Qué es EcoPuntos?</h2>
+    <p class="section-tag">Sistema de reciclaje inteligente</p>
+
+    <ul class="info-list">
+      <li>♻️ Registro de reciclaje con QR</li>
+      <li>📍 Mapa de tachos inteligentes</li>
+      <li>⭐ Acumulación de puntos</li>
+      <li>🎁 Canje por recompensas reales</li>
+    </ul>
+
+    <div class="hero-cards">
+     <div class="card card-guinda">
+  <h3>Tachos inteligentes</h3>
+  <p>QR y sensores que validan el depósito.</p>
+</div>
+
+<div class="card card-mustaza">
+  <h3>App con mapa</h3>
+  <p>Ubica tachos cercanos fácilmente.</p>
+</div>
+
+<div class="card card-olivo">
+  <h3>Recompensas</h3>
+  <p>Beneficios por reciclar correctamente.</p>
+</div>
+
+    </div>
+  </section>
+
+  <!-- CÓMO FUNCIONA / MVP -->
+  <section class="mvp">
+    <h2>Cómo funciona</h2>
+    <p class="section-tag">Prototipo funcional</p>
+
+    <div class="mvp-grid">
+
+      <!-- MAPA -->
+      <div class="mvp-left">
+        <h3>Mapa</h3>
+        <p class="hint">Encuentra tachos cercanos a tu ubicación.</p>
+
+        <div class="map-placeholder">
+          <img src="mapa_peru.png" class="real-map" alt="Mapa del Perú">
+          <div class="map-pins">
+            <button class="pin" data-id="t1">Tacho 1<br><span>200 m</span></button>
+            <button class="pin" data-id="t2">Tacho 2<br><span>350 m</span></button>
+            <button class="pin" data-id="t3">Tacho 3<br><span>420 m</span></button>
+          </div>
+        </div>
+
+        <button class="btn primary full">Ver mapa</button>
+      </div>
+
+      <!-- REGISTRO -->
+      <div class="mvp-right">
+        <h3>Registrar reciclaje</h3>
+
+        <div class="tacho-card">
+          <div class="tacho-info">
+            <h4 id="tachoTitle">Tacho 1</h4>
+            <p id="tachoStatus">Estado: Disponible</p>
+
+            <button id="scanBtn" class="btn primary full">
+              Escanear QR y registrar
+            </button>
+
+            <button id="evidenceBtn" class="btn secondary full">
+              Adjuntar foto
+            </button>
+
+            <input id="photoInput" type="file" accept="image/*" hidden>
+            <p id="evidenceMsg" class="small muted"></p>
+          </div>
+        </div>
+
+        <div class="points-panel">
+          <h4>Mi saldo</h4>
+          <div id="points" class="points">0 pts</div>
+
+          <h5>Recompensas</h5>
+          <ul class="rewards">
+            <li>⭐ Yape / Plin — 50 pts</li>
+            <li>⭐ Cineplanet — 120 pts</li>
+            <li>⭐ Uber — 200 pts</li>
+            <li>⭐ Grifos aliados — 180 pts</li>
+          </ul>
+
+          <button id="claimBtn" class="btn secondary full">
+            Canjear recompensa
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVIDENCIA -->
+  <section class="evidence">
+    <h2>Evidencia y seguridad</h2>
+    <p>El sistema valida el reciclaje mediante sensor y QR.</p>
+    <strong>“Reciclaje registrado correctamente”</strong>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>¿Listo para empezar?</h2>
+
+    <p>Únete y comienza a sumar puntos hoy.</p>
+    <button class="btn primary">Crear cuenta</button>
+  </section>
+
+</main>
+<div class="imagenes-extra">
+  <img src="imagenlogo.jpg" alt="Logo EcoPuntos">
+  <img src="imagenapp.jpg" alt="Vista de la app EcoPuntos">
+</div>
+
+
+<footer class="footer">
+  <p>EcoPuntos Perú © 2025</p>
+</footer>
+
+<template id="toastTpl"><div class="toast"></div></template>
+<script src="app.js"></script>
+</body>
+</html>
